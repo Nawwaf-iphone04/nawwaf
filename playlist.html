@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playlist</title>
+  <style>
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: radial-gradient(circle, #1b0027, #000000);
+      margin: 0;
+      padding: 0;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 45px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      text-shadow: 0 0 12px #ff00ea, 0 0 20px #ff00ea;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 35px;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .card {
+      background: rgba(30, 0, 52, 0.6);
+      border-radius: 25px;
+      width: 300px;
+      padding: 20px;
+      box-shadow: 0 0 18px rgba(255, 0, 242, 0.4);
+      backdrop-filter: blur(10px);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 0 28px rgba(255, 0, 242, 0.7);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 20px;
+      margin-bottom: 15px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    }
+
+    .card h3 {
+      font-size: 24px;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px #ffffff;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 20px;
+      color: white;
+      background: linear-gradient(45deg, #ff00ea, #9d00ff);
+      border-radius: 12px;
+      font-weight: bold;
+      transition: 0.4s;
+      letter-spacing: 1px;
+    }
+
+    .btn:hover {
+      background: linear-gradient(45deg, #ff55f1, #c300ff);
+      transform: scale(1.1);
+      box-shadow: 0 0 12px #ff00ea;
+    }
+
+    /* Back to home button */
+    .back-btn {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 12px 22px;
+      background: #333;
+      border-radius: 12px;
+      font-size: 18px;
+      color: white;
+      text-decoration: none;
+      transition: 0.4s;
+    }
+
+    .back-btn:hover {
+      background: #ff00ea;
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #ff00ea;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>My Favorite Playlist</h1>
+
+  <div class="container">
+
+    <!-- GUTS -->
+    <div class="card">
+      <img src="olip2.jpg.jpg" alt="GUTS album cover">
+      <h3>GUTS – Olivia Rodrigo</h3>
+      <a class="btn" href="guts.html">Open Playlist</a>
+    </div>
+
+    <!-- SOUR -->
+    <div class="card">
+      <img src="olip.jpg.jpg" alt="SOUR album cover">
+      <h3>SOUR – Olivia Rodrigo</h3>
+      <a class="btn" href="sour.html">Open Playlist</a>
+    </div>
+
+    <!-- Zephyr -->
+    <div class="card">
+      <img src="niki.jpg.jpg" alt="Zephyr album cover">
+      <h3>Zephyr – NIKI</h3>
+      <a class="btn" href="zephyr.html">Open Playlist</a>
+    </div>
+
+  </div>
+
+  <a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+</body>
+</html>

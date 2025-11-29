@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zephyr Playlist</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #001933, #000);
+    min-height: 100vh;
+    text-align: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 0;
+  }
+
+  h1 {
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px rgba(0, 174, 255, 0.6);
+  }
+
+  .cover {
+    width: 300px;
+    border-radius: 25px;
+    margin-top: 15px;
+    box-shadow: 0 0 25px rgba(0, 153, 255, 0.4), 0 0 60px rgba(0,0,0,0.8);
+    transition: 0.4s;
+  }
+  .cover:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(0,153,255,0.7);
+  }
+
+  ul {
+    margin-top: 35px;
+    list-style: none;
+    width: 80%;
+    max-width: 700px;
+  }
+
+  li {
+    background: rgba(255, 255, 255, 0.12);
+    margin: 10px 0;
+    padding: 16px;
+    font-size: 21px;
+    border-radius: 14px;
+    font-weight: 600;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.4);
+    transition: 0.3s ease-in-out;
+  }
+  li:hover {
+    background: rgba(0,153,255,0.4);
+    transform: scale(1.03);
+  }
+
+  a.btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 30px;
+    background: #009dff;
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(0,153,255,0.6);
+  }
+  a.btn:hover {
+    background: #00d1ff;
+    box-shadow: 0 0 30px rgba(0,200,255,0.9);
+  }
+</style>
+</head>
+<body>
+
+<h1>Zephyr – NIKI</h1>
+<img class="cover" src="niki.jpg.jpg" alt="Zephyr Cover">
+
+<ul>
+  <li>Vintage</li>
+  <li>New York</li>
+  <li>Newsflash!</li>
+  <li>Friends</li>
+  <li>Plan B</li>
+  <li>Little Little</li>
+  <li>Around</li>
+</ul>
+
+<a class="btn" href="playlist.html">Back to Playlist</a>
+
+</body>
+</html>
